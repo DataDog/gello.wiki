@@ -4,17 +4,17 @@ _Gello_ was developed to help Datadog manage GitHub Issues and Pull Requests ope
 
 When you login to _Gello_, you will be prompted to create a new subscription.
 
-![Creating a Subscription](/images/create_subscription.png)
+![Creating a Subscription](https://github.com/DataDog/gello/blob/master/images/create_subscription.png)
 
 Steps to create a new subscription:
 
 1. Type in the name of the board you wish to create cards to. The input field will autocomplete with values pulled from Trello:
 
-![Board Autocomplete](/images/board_autocomplete.png)
+![Board Autocomplete](https://github.com/DataDog/gello/blob/master/images/board_autocomplete.png)
 
 2. Type in the repository name you wish to create cards to. The input field will autocomplete with your organization's public repositories, pulled from GitHub:
 
-![Repository Autocomplete](/images/repo_autocomplete.png)
+![Repository Autocomplete](https://github.com/DataDog/gello/blob/master/images/repo_autocomplete.png)
 
 3. Select if you would like `autocard` functionality for Issues, Pull Requests, or both:
 
@@ -36,11 +36,11 @@ Steps to create a Subscribed List:
 
 1. After creating a _subscription_ between a GitHub repository and a Trello board, click on a link under the "Subscribed Lists" column in the subscriptions table:
 
-![Subscriptions](/images/subscriptions_highlight_subscribed_lists.png)
+![Subscriptions](https://github.com/DataDog/gello/blob/master/images/subscriptions_highlight_subscribed_lists.png)
 
 2. Fill out the form to create a subscribed list:
 
-![Create a Subscribed List](/images/create_subscribed_list.png)
+![Create a Subscribed List](https://github.com/DataDog/gello/blob/master/images/create_subscribed_list.png)
 
 ### Aggregating Community Contributions
 
@@ -50,14 +50,14 @@ In addition to creating cards on the lists of Trello boards subscribed, Gello ke
 
 To see open community issues on a repository aggregated by a Trello board, click on a link under the "Issues" column in the subscriptions table:
 
-![Subscriptions Issues Link](/images/subscriptions_highlight_issues.png)
+![Subscriptions Issues Link](https://github.com/DataDog/gello/blob/master/images/subscriptions_highlight_issues.png)
 
 Here there's a paginated listing of all community issues still open, with links to the corresponding GitHub url, and Trello url (for the card created by _Gello_):
 
-![Community Issues By Board](/images/community_issues_by_board.png)
+![Community Issues By Board](https://github.com/DataDog/gello/blob/master/images/community_issues_by_board.png)
 
 #### Aggregating Community Pull Requests
 
 Likewise, to see open community pull requests on a repository aggregated by a Trello board, click on a link under the "Pull Requests" column in the subscriptions table:
 
-![Subscriptions Issues Link](/images/subscriptions_highlight_pull_requests.png)
+![Subscriptions Issues Link](https://github.com/DataDog/gello/blob/master/images/subscriptions_highlight_pull_requests.png)
