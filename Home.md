@@ -4,30 +4,12 @@ ___
 
 #### Table Of Contents
 
-[Feature Overview](#feature-overview)
-  * [Creating a Subscription](#creating-a-subscription)
-    * [Autocard](#autocard)
-    * [Manual](#manual)
-    * [Selecting Your Lists](#selecting-your-lists)
-  * [Aggregating Community Contributions](#aggregating-community-contributions)
-    * [Issues](#aggregating-community-issues)
-    * [Pull Requests](#aggregating-community-pull-requests)
+[Feature Overview](https://github.com/DataDog/gello/wiki/Feature-Overview)
 
-[How it Works](#how-it-works)
-  * [GitHub Webhooks](#github-webhooks)
-  * [GitHub Events](#github-events)
-    * [Pull Request Event](#pull-request-event)
-    * [Issue Event](#issue-event)
-    * [Pull Request Comment Event](#pull-request-comment-event)
-    * [Issue Comment Event](#issue-comment-event)
+[How it Works](https://github.com/DataDog/gello/wiki/How-it-works)
 
-[Configuration](#configuration)
-  * [Configure the Server](#configure-the-server)
-    * [GitHub API Token Permissions](#github-api-token)
-    * [Trello Configuration](#trello-configuration)
+[Configuration](https://github.com/DataDog/gello/wiki/Configuration)
 
-[Development Setup](#development-setup)
-  * [macOS Development Setup](#macos-development-setup)
+[Development Setup](https://github.com/DataDog/gello/wiki/Development-Setup)
 
-[Deployment](#deployment)
-  * [Deploying to Heroku](#deploying-to-heroku)
+[Deployment](https://github.com/DataDog/gello/wiki/Deployment)
