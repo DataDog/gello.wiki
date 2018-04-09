@@ -30,7 +30,7 @@ heroku addons:create heroku-postgresql
 heroku addons
 ```
 
-![Addons](/images/heroku_addons.png)
+![Addons](https://github.com/DataDog/gello/blob/master/images/heroku_addons.png)
 
 6. Configure your environment variables
 
