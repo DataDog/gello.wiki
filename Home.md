@@ -4,12 +4,12 @@ ___
 
 #### Table Of Contents
 
-[Feature Overview](https://github.com/DataDog/gello/wiki/Feature-Overview)
+1. [Feature Overview](https://github.com/DataDog/gello/wiki/Feature-Overview)
 
-[How it Works](https://github.com/DataDog/gello/wiki/How-it-works)
+2. [How it Works](https://github.com/DataDog/gello/wiki/How-it-works)
 
-[Configuration](https://github.com/DataDog/gello/wiki/Configuration)
+3. [Configuration](https://github.com/DataDog/gello/wiki/Configuration)
 
-[Development Setup](https://github.com/DataDog/gello/wiki/Development-Setup)
+4. [Deployment](https://github.com/DataDog/gello/wiki/Deployment)
 
-[Deployment](https://github.com/DataDog/gello/wiki/Deployment)
+5. [Development Setup](https://github.com/DataDog/gello/wiki/Development-Setup)
