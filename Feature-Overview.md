@@ -1,4 +1,4 @@
-_Gello_ was developed to help Datadog manage GitHub Issues and Pull Requests open by community members, and incorporate them into our biweekly sprints.
+_Gello_ was developed to help Datadog manage GitHub Issues and Pull Requests opened by community members, and incorporate them into our biweekly sprints.
 
 ### Creating a Subscription
 
@@ -12,7 +12,7 @@ Steps to create a new subscription:
 
 ![Board Autocomplete](https://github.com/DataDog/gello/blob/master/images/board_autocomplete.png)
 
-2. Type in the repository name you wish to create cards to. The input field will autocomplete with your organization's public repositories, pulled from GitHub:
+2. Type in the repository name you wish to create cards from. The input field will autocomplete with your organization's public repositories, pulled from GitHub:
 
 ![Repository Autocomplete](https://github.com/DataDog/gello/blob/master/images/repo_autocomplete.png)
 
