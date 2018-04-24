@@ -64,3 +64,20 @@ celery worker -A celery_worker.celery --loglevel=info
 pyenv activate v-3.6.4
 python run.py
 ```
+
+### Unit Tests
+
+Unit tests may be run with:
+
+```bash
+python manage.py test
+```
+
+### Coverage Reports
+
+Coverage reports may be generated with:
+
+```bash
+coverage run --source=app manage.py test
+coverage report
+```
