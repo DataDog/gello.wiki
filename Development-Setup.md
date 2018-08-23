@@ -10,7 +10,7 @@ sudo easy_install pip
 
 ```bash
 brew update
-brew install pyenv
+brew install pyenv pyenv-virtualenv
 ```
 
 3. Install Python 3.6.4 with Pyenv
