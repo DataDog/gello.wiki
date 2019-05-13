@@ -1,69 +1,87 @@
 ### macOS Development Setup
 
+0. If PostgreSQL and Redis are not installed locally, install them
+    ```bash
+    brew install postgresql
+    brew install redis
+    ```
+
 1. Install the pip package manager
 
-```bash
-sudo easy_install pip
-```
+    ```bash
+    sudo easy_install pip
+    ```
 
 2. Install [Pyenv with brew](https://github.com/pyenv/pyenv#homebrew-on-mac-os-x)
 
-```bash
-brew update
-brew install pyenv pyenv-virtualenv
-```
+    ```bash
+    brew update
+    brew install pyenv pyenv-virtualenv
+    ```
 
 3. Install Python 3.6.4 with Pyenv
 
-```bash
-pyenv install 3.6.4
-```
+    ```bash
+    pyenv install 3.6.4
+    ```
 
 4. Create and activate `virtualenv` with Python 3.6.4
 
-```bash
-pyenv virtualenv 3.6.4 v-3.6.4
-pyenv activate v-3.6.4
-```
+    ```bash
+    pyenv virtualenv 3.6.4 v-3.6.4
+    pyenv activate v-3.6.4
+    ```
 
 5. Install the dependencies
 
-```bash
-pip install pipenv
-pipenv install
-```
+    ```bash
+    pip install pipenv
+    pipenv install
+    ```
 
 6. Create a PostgreSQL database
 
-```bash
-createdb your_postgresql_database_name
-```
+    ```bash
+    createdb your_postgresql_database_name
+    ```
 
-7. Run the database migrations
+7. Install dotenv  
+    ```bash
+    sudo pip install python-dotenv
+    ```
 
-```bash
-python manage.py db upgrade
-```
+    In root directory of gello, create a .env file following the same format as .env.sample
 
-8. Run the deployment command to fetch API Data and create the admin user
+    ```bash
+    cp .env.sample .env
+    ```
+    Follow [configuration guide](https://github.com/DataDog/gello/wiki/Configuration) to configure environment variables in .env
 
-```bash
-python manage.py deploy
-```
+8. Run the database migrations
 
-9. In one terminal, start the worker
+    ```bash
+    python manage.py db upgrade
+    ```
 
-```bash
-pyenv activate v-3.6.4
-celery worker -A celery_worker.celery --loglevel=info
-```
+9. Run the deployment command to fetch API Data and create the admin user
 
-10. In another terminal, run the server
+    ```bash
+    python manage.py deploy
+    ```
 
-```bash
-pyenv activate v-3.6.4
-python run.py
-```
+10. In one terminal, start the worker
+
+    ```bash
+    pyenv activate v-3.6.4
+    celery worker -A celery_worker.celery --loglevel=info
+    ```
+
+11. In another terminal, run the server
+
+    ```bash
+    pyenv activate v-3.6.4
+    python run.py
+    ```
 
 ### Unit Tests
 
