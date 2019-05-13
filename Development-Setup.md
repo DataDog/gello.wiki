@@ -99,3 +99,29 @@ Coverage reports may be generated with:
 coverage run --source=app manage.py test
 coverage report
 ```
+
+### Common Errors
+
+Below are errors that you might encounter during local set-up and their solutions:
+
+#### ZipImportError
+> zipimport.ZipImportError: can't decompress data; zlib not available
+
+Run '`brew info zlib`', and follow output instructions to set corresponding environment variables.
+
+ 
+#### pyenv-virtualenv Initialization Error
+> Failed to activate virtualenv. Perhaps pyenv-virtualenv has not been loaded into your shell properly. Please restart current shell and try again.
+
+Add the following to your bashrc file ( ~/.bashrc):
+
+```bash
+eval "$(pyenv init -)"
+eval "$(pyenv virtualenv-init -)"
+```
+
+#### GithubException
+> github.GithubException.RateLimitExceededException: 403 {'message': "API rate limit exceeded."}
+
+Verify that the *GITHUB_API_TOKEN* and *GITHUB_ORG_LOGIN* are set up correctly in *.env*, and that environment variables are loaded properly.
+ 
