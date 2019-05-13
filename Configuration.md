@@ -6,17 +6,17 @@ _Gello_ requires certain environment variables to be set for the server to be ru
 ```bash
 # Admin user configuration
 ADMIN_EMAIL='an_email_account@gmail.com'
-ADMIN_PASSWORD='an_admin_password'
+ADMIN_PASSWORD='an_admin_password' # create a password for logging into gello
 
 # Database configuration
-DATABASE_URL='the_url_for_a_postgresql_database'
+DATABASE_URL='the_url_for_a_postgresql_database' # likely postgresql://localhost:5432/your_postgresql_database_name
 
 # Redis configuration
 REDIS_URL='the_url_for_a_redis_client' # defaults to 'redis://localhost:6379/0'
 
 # GitHub configuration values
 GITHUB_API_TOKEN='An API token for a user with access to your GitHub organization'
-GITHUB_ORG_LOGIN='The login for your GitHub organization'
+GITHUB_ORG_LOGIN='The login for your GitHub organization' # also the name for your Github organization
 
 # Trello configuration values
 TRELLO_ORG_NAME='The name for your Trello organization'
